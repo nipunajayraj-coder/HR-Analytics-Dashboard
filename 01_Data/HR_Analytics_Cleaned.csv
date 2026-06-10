@@ -1,0 +1,501 @@
+Employee_ID,Employee_Name,Age,Gender,Department,Job_Role,Education,Salary,Years_at_Company,Performance_Rating,Job_Satisfaction,Work_Life_Balance,Overtime,Attrition,Attendance_Percentage,Marital_Status
+EMP0001,Christopher Brown,60,Male,Marketing,Marketing Manager,Bachelor,85097,3,5,2,3,Yes,No,97.97,Married
+EMP0002,John White,50,Female,It,Tech Lead,Bachelor,80942,6,5,3,2,No,No,99.83,Single
+EMP0003,James Davis,36,Male,Finance,Accountant,Bachelor,72349,12,4,4,2,Yes,No,92.27,Divorced
+EMP0004,Lisa Jones,64,Female,Hr,Payroll Specialist,Master,113973,2,5,3,1,Yes,No,85.43,Divorced
+EMP0005,Nancy Brown,29,Female,Hr,Hr Specialist,Bachelor,51020,15,4,3,2,Yes,Yes,80.43,Single
+EMP0006,Sandra White,42,Male,Marketing,Content Writer,Bachelor,72223,8,4,3,1,No,Yes,76.63,Married
+EMP0007,Mark Moore,60,Female,Sales,Sales Manager,Bachelor,93983,7,3,3,3,No,No,82.1,Widowed
+EMP0008,Michael Jackson,40,Female,Sales,Business Development Manager,Master,84951,19,4,4,1,Yes,Yes,77.99,Single
+EMP0009,Jennifer Johnson,44,Male,Hr,Hr Coordinator,Bachelor,71329,12,4,2,4,No,No,91.64,Married
+EMP0010,John Williams,32,Female,Sales,Sales Executive,Bachelor,60073,16,5,1,3,Yes,No,88.78,Single
+EMP0011,Robert Davis,32,Male,Sales,Sales Manager,High School,36075,16,4,2,3,Yes,Yes,75.83,Married
+EMP0012,Charles Martin,45,Female,Finance,Finance Manager,Master,96241,16,5,3,2,No,No,85.61,Single
+EMP0013,John Moore,57,Male,It,Software Developer,Master,104395,0,4,3,3,Yes,Yes,83.57,Married
+EMP0014,Robert Thompson,61,Female,Marketing,Brand Manager,Bachelor,91097,7,2,4,4,No,No,100.0,Single
+EMP0015,Christopher Thompson,45,Male,Operations,Operations Manager,Master,88562,18,5,3,1,No,Yes,92.23,Married
+EMP0016,Barbara Wilson,24,Male,It,Systems Administrator,Master,69812,5,4,3,2,Yes,Yes,87.23,Widowed
+EMP0017,Lisa Anderson,43,Female,Hr,Hr Coordinator,Bachelor,74611,2,3,1,3,Yes,No,95.38,Married
+EMP0018,Thomas Rodriguez,23,Male,It,Database Administrator,Master,69135,26,4,3,1,No,No,91.34,Married
+EMP0019,Karen Ramirez,45,Male,Finance,Controller,Bachelor,81634,4,2,3,1,Yes,No,82.98,Married
+EMP0020,John Harris,51,Female,Hr,Recruiter,High School,57001,12,4,1,2,Yes,No,90.15,Single
+EMP0021,Karen Garcia,59,Female,Finance,Financial Analyst,Bachelor,88123,14,4,2,1,Yes,No,87.15,Single
+EMP0022,Daniel Wilson,23,Female,It,Tech Lead,High School,35662,13,3,2,3,Yes,No,92.77,Divorced
+EMP0023,William Rodriguez,42,Female,Finance,Accountant,Bachelor,62908,28,5,1,2,Yes,No,98.17,Married
+EMP0024,David Miller,54,Male,It,Software Developer,Master,93195,22,4,3,4,No,No,100.0,Single
+EMP0025,Matthew Hernandez,33,Male,Hr,Hr Specialist,High School,33371,15,3,2,3,Yes,No,92.32,Married
+EMP0026,Sarah Williams,43,Male,Customer Service,Quality Analyst,High School,57312,17,4,3,3,Yes,No,83.66,Single
+EMP0027,Richard Brown,46,Female,Operations,Operations Manager,Bachelor,71240,21,5,4,3,Yes,No,92.31,Single
+EMP0028,Anna Ramirez,48,Female,Sales,Business Development Manager,Master,108790,28,3,3,4,No,No,92.45,Widowed
+EMP0029,Anna Martin,63,Female,Marketing,Marketing Manager,Bachelor,88178,21,3,4,2,No,No,95.39,Divorced
+EMP0030,James Sanchez,49,Female,It,Systems Administrator,Bachelor,77922,10,1,3,4,No,No,91.9,Married
+EMP0031,Emily White,37,Male,Marketing,Brand Manager,High School,52710,2,1,3,3,No,No,92.33,Widowed
+EMP0032,Joseph Moore,36,Male,Operations,Operations Specialist,High School,54030,21,4,4,3,No,No,88.84,Married
+EMP0033,Sarah Robinson,24,Male,It,Systems Administrator,Phd,97307,9,4,2,3,Yes,Yes,79.5,Married
+EMP0034,Richard Williams,58,Male,Sales,Sales Executive,Phd,127041,9,3,4,2,No,Yes,86.11,Single
+EMP0035,Barbara Martinez,28,Male,Hr,Hr Coordinator,High School,41120,29,4,1,2,Yes,No,81.96,Single
+EMP0036,Anthony Lee,42,Female,It,Systems Administrator,Phd,107962,20,3,3,3,No,Yes,79.46,Married
+EMP0037,Carol Lewis,30,Male,Finance,Financial Analyst,Bachelor,61891,15,5,1,1,Yes,No,95.44,Divorced
+EMP0038,Betty Lopez,60,Male,Hr,Payroll Specialist,Master,105244,11,5,3,3,No,Yes,95.13,Married
+EMP0039,Thomas Miller,39,Male,Sales,Account Manager,Bachelor,62909,1,3,3,2,No,Yes,78.81,Single
+EMP0040,Daniel Williams,25,Female,Marketing,Marketing Manager,Bachelor,52983,8,5,3,1,No,No,97.93,Single
+EMP0041,Emily Perez,46,Female,Customer Service,Support Lead,Bachelor,73149,23,4,2,1,Yes,No,100.0,Married
+EMP0042,Lisa Harris,35,Male,It,Systems Administrator,Master,80733,2,3,2,1,Yes,Yes,78.92,Single
+EMP0043,Maria Williams,30,Male,Sales,Account Manager,High School,41481,23,3,1,3,Yes,No,89.21,Married
+EMP0044,Betty Davis,47,Female,Hr,Recruiter,High School,59776,29,4,2,2,Yes,Yes,80.54,Single
+EMP0045,Betty Brown,23,Male,Sales,Account Manager,Bachelor,51442,24,4,4,4,No,No,91.59,Single
+EMP0046,Richard Rodriguez,41,Female,Marketing,Digital Marketing Specialist,Master,96387,29,5,2,3,No,Yes,90.73,Married
+EMP0047,Joseph Lee,49,Female,Sales,Business Development Manager,Bachelor,71291,14,4,4,1,No,No,88.13,Married
+EMP0048,Anthony Lopez,28,Male,Finance,Finance Manager,Master,75031,2,5,4,3,No,No,99.69,Single
+EMP0049,Jessica Lopez,29,Male,Hr,Hr Coordinator,Phd,88415,18,4,2,4,Yes,Yes,75.59,Single
+EMP0050,Anna Miller,56,Female,Finance,Budget Analyst,High School,54667,17,4,3,3,No,No,85.68,Married
+EMP0051,Sandra Rodriguez,35,Male,Finance,Controller,Master,82586,7,4,1,1,Yes,No,94.62,Single
+EMP0052,Daniel Robinson,38,Male,Marketing,Marketing Analyst,Bachelor,65391,25,3,1,4,Yes,No,98.15,Married
+EMP0053,Sandra Lee,57,Female,Hr,Payroll Specialist,Master,112567,16,4,1,3,No,No,92.89,Divorced
+EMP0054,Michael Martin,61,Female,Sales,Business Development Manager,Bachelor,92154,7,4,3,1,Yes,No,94.18,Single
+EMP0055,Christopher Garcia,25,Female,Sales,Sales Lead,Master,67879,6,1,3,1,No,No,100.0,Divorced
+EMP0056,Barbara White,23,Female,Marketing,Content Writer,Master,80270,29,4,3,3,Yes,No,98.22,Single
+EMP0057,Lisa Garcia,27,Male,Marketing,Digital Marketing Specialist,Master,81105,6,3,3,1,No,No,92.15,Married
+EMP0058,Joseph Gonzalez,63,Male,Finance,Financial Analyst,Master,113910,2,4,2,3,Yes,No,89.84,Married
+EMP0059,James Robinson,25,Female,Finance,Finance Manager,Bachelor,51867,0,4,3,2,No,No,97.48,Divorced
+EMP0060,Christopher Thompson,50,Female,Finance,Controller,Bachelor,73202,3,3,3,4,No,Yes,88.63,Single
+EMP0061,Barbara Davis,39,Male,Sales,Sales Manager,Master,85138,24,3,1,3,Yes,No,94.09,Married
+EMP0062,Sandra Hernandez,47,Female,Marketing,Marketing Analyst,Bachelor,80443,4,3,2,1,Yes,No,90.36,Widowed
+EMP0063,Anthony Harris,55,Male,It,Tech Lead,High School,72422,0,5,3,1,No,No,91.62,Married
+EMP0064,Matthew Johnson,31,Male,It,Tech Lead,Master,86716,14,1,2,3,Yes,Yes,80.82,Married
+EMP0065,Lisa Clark,57,Male,It,Database Administrator,Master,102555,4,5,3,3,No,No,90.45,Single
+EMP0066,Emily Sanchez,35,Male,Sales,Sales Lead,Master,77401,12,3,2,3,Yes,Yes,77.19,Married
+EMP0067,William Gonzalez,52,Male,Sales,Sales Executive,Bachelor,80704,7,5,2,2,Yes,Yes,84.12,Single
+EMP0068,James Williams,36,Male,Operations,Operations Specialist,Master,75157,7,5,2,2,Yes,No,88.77,Single
+EMP0069,Robert Robinson,29,Male,Sales,Sales Lead,Bachelor,58615,4,4,2,1,Yes,Yes,83.42,Married
+EMP0070,Thomas Lewis,35,Female,Finance,Accountant,Master,82261,27,4,3,3,No,Yes,65.2,Single
+EMP0071,Daniel Hernandez,44,Female,Hr,Payroll Specialist,High School,49669,8,4,3,1,No,No,89.0,Divorced
+EMP0072,Robert Lee,61,Female,It,It Manager,Master,101026,0,4,3,2,No,Yes,90.79,Divorced
+EMP0073,Patricia Gonzalez,42,Female,Hr,Hr Specialist,Phd,107568,3,2,4,3,No,No,87.5,Married
+EMP0074,Mark Robinson,37,Male,It,Systems Administrator,High School,42336,2,1,3,4,Yes,No,94.96,Married
+EMP0075,Christopher Anderson,39,Male,Operations,Logistics Coordinator,Phd,96150,1,2,3,2,No,No,87.91,Married
+EMP0076,David Rodriguez,45,Female,Hr,Hr Specialist,Bachelor,58638,7,3,2,2,Yes,No,95.88,Single
+EMP0077,David Davis,47,Male,Finance,Budget Analyst,Master,94862,22,3,3,3,No,No,90.51,Married
+EMP0078,Nancy Moore,46,Female,It,Systems Administrator,Master,102861,8,4,3,3,No,Yes,79.31,Single
+EMP0079,Barbara Rodriguez,62,Male,Finance,Budget Analyst,Bachelor,98306,1,5,2,2,Yes,No,92.27,Single
+EMP0080,Nancy Jackson,50,Female,Customer Service,Customer Service Representative,Master,95714,13,3,3,4,Yes,No,85.28,Married
+EMP0081,Jennifer Lewis,36,Male,Operations,Supply Chain Analyst,Master,80988,13,4,2,3,No,No,96.86,Married
+EMP0082,Thomas Gonzalez,22,Female,Hr,Recruiter,Bachelor,52343,3,3,3,2,No,No,98.52,Divorced
+EMP0083,Anna Davis,46,Male,Sales,Sales Executive,Bachelor,69008,29,4,4,2,No,No,90.2,Single
+EMP0084,David Taylor,28,Female,Hr,Recruiter,Master,77508,5,5,4,3,Yes,No,94.62,Married
+EMP0085,Patricia Williams,30,Male,Finance,Controller,Master,81830,10,5,3,3,Yes,No,95.89,Single
+EMP0086,Matthew Johnson,45,Female,Sales,Account Manager,Master,99134,2,5,3,1,No,No,91.54,Married
+EMP0087,Betty Brown,22,Female,It,Tech Lead,Master,69499,7,1,3,3,Yes,No,86.46,Married
+EMP0088,David Lee,29,Male,Finance,Accountant,Bachelor,55981,2,4,3,3,No,No,99.97,Married
+EMP0089,Jessica Sanchez,45,Female,It,Database Administrator,Master,88610,13,4,1,2,Yes,Yes,78.86,Single
+EMP0090,Sandra Wilson,32,Female,Operations,Operations Specialist,High School,35865,27,3,3,3,No,No,88.95,Single
+EMP0091,Carol Williams,38,Male,Sales,Account Manager,Bachelor,64867,12,5,3,4,Yes,No,100.0,Single
+EMP0092,Richard Gonzalez,29,Female,Sales,Sales Executive,High School,38836,12,2,4,1,No,No,95.05,Married
+EMP0093,Carol Anderson,56,Female,Operations,Operations Manager,Bachelor,88567,1,4,3,2,No,No,93.29,Divorced
+EMP0094,Charles Rodriguez,56,Female,It,Systems Administrator,Bachelor,79984,12,3,3,2,No,No,87.15,Single
+EMP0095,Barbara Ramirez,54,Male,Operations,Process Analyst,Bachelor,89463,28,3,3,4,No,No,96.01,Married
+EMP0096,John Perez,26,Male,It,Database Administrator,Master,72644,18,4,3,4,No,No,100.0,Divorced
+EMP0097,Nancy Brown,63,Female,Hr,Recruiter,Bachelor,90893,26,4,3,2,No,No,96.4,Married
+EMP0098,Sandra Lewis,60,Female,Operations,Logistics Coordinator,Bachelor,84263,5,3,2,3,Yes,No,94.48,Married
+EMP0099,Barbara Harris,62,Male,Operations,Supply Chain Analyst,Bachelor,77878,15,3,3,3,No,No,95.61,Married
+EMP0100,James Harris,49,Female,Operations,Logistics Coordinator,Bachelor,81420,1,4,4,3,Yes,No,90.36,Single
+EMP0101,Christopher Hernandez,28,Male,Hr,Payroll Specialist,Bachelor,59684,7,2,3,2,Yes,No,90.31,Single
+EMP0102,Sarah Martinez,30,Male,Finance,Budget Analyst,High School,36593,16,3,2,2,No,Yes,79.2,Single
+EMP0103,Jennifer Garcia,29,Male,It,Tech Lead,Bachelor,57334,22,5,3,2,Yes,Yes,77.4,Divorced
+EMP0104,Joseph Smith,33,Male,Sales,Sales Lead,Master,83579,1,4,4,3,No,No,90.24,Divorced
+EMP0105,Nancy Lewis,55,Female,Marketing,Marketing Analyst,Bachelor,75187,9,3,1,1,Yes,No,90.21,Married
+EMP0106,Nancy Rodriguez,54,Male,Sales,Business Development Manager,Bachelor,79354,27,4,3,4,No,No,90.78,Single
+EMP0107,Charles Harris,44,Female,Customer Service,Customer Service Supervisor,Bachelor,75971,15,4,4,1,No,No,90.64,Married
+EMP0108,Jessica Taylor,45,Female,It,Systems Administrator,Master,86728,5,5,3,2,No,No,93.22,Single
+EMP0109,Catherine Brown,58,Female,Sales,Account Manager,Bachelor,87467,27,4,4,3,No,No,92.39,Single
+EMP0110,Betty Lee,56,Male,It,Systems Administrator,Bachelor,77217,1,3,3,3,Yes,No,92.84,Married
+EMP0111,Maria Clark,61,Male,Marketing,Content Writer,High School,71332,1,3,3,1,No,No,99.61,Divorced
+EMP0112,Christopher Taylor,43,Female,Operations,Logistics Coordinator,Bachelor,70821,25,3,3,2,Yes,No,92.38,Divorced
+EMP0113,Carol Miller,48,Female,Operations,Process Analyst,Bachelor,67924,12,4,2,4,Yes,Yes,99.69,Married
+EMP0114,David Lopez,56,Male,Finance,Financial Analyst,Bachelor,89823,23,1,2,2,Yes,Yes,84.82,Single
+EMP0115,Matthew Garcia,22,Female,Operations,Process Analyst,Bachelor,46327,14,4,3,2,No,No,89.76,Single
+EMP0116,Barbara Harris,56,Female,Marketing,Content Writer,Bachelor,79948,27,3,2,3,No,No,98.75,Single
+EMP0117,Catherine Taylor,58,Female,Hr,Hr Manager,Bachelor,87002,1,3,3,1,Yes,No,91.6,Married
+EMP0118,Catherine Smith,35,Female,It,Tech Lead,Master,88743,6,5,4,2,No,No,80.03,Married
+EMP0119,Carol Hernandez,24,Female,Hr,Recruiter,Master,66920,2,4,4,2,Yes,Yes,81.97,Married
+EMP0120,Patricia Smith,22,Male,Customer Service,Customer Support Specialist,Master,70308,7,2,3,2,No,Yes,80.01,Married
+EMP0121,Sarah Robinson,26,Female,Customer Service,Customer Support Specialist,Phd,91144,22,4,4,2,No,Yes,94.85,Single
+EMP0122,Anna Lewis,47,Female,Sales,Account Manager,High School,58465,13,1,3,1,No,No,87.51,Single
+EMP0123,Anthony Sanchez,35,Male,Operations,Logistics Coordinator,Bachelor,63882,23,4,3,2,No,No,90.34,Married
+EMP0124,Maria Davis,60,Male,Customer Service,Quality Analyst,High School,66164,29,4,2,1,Yes,No,98.34,Single
+EMP0125,Emily Davis,48,Male,Sales,Business Development Manager,Bachelor,71862,22,3,3,3,No,No,93.97,Married
+EMP0126,Mark Jackson,30,Female,Finance,Budget Analyst,Master,78430,26,4,3,2,No,Yes,80.63,Divorced
+EMP0127,Michael Williams,36,Female,Marketing,Content Writer,Bachelor,58639,21,4,3,2,No,Yes,75.95,Married
+EMP0128,Nancy Thomas,36,Male,Sales,Sales Executive,Master,69393,28,4,3,4,No,No,93.76,Single
+EMP0129,Anthony Williams,47,Female,Operations,Process Analyst,High School,57182,6,1,1,3,Yes,Yes,81.77,Single
+EMP0130,Matthew Moore,63,Male,Hr,Hr Specialist,Master,115519,20,3,3,1,No,No,88.16,Married
+EMP0131,Matthew Jones,34,Female,Customer Service,Customer Support Specialist,Bachelor,50185,6,5,4,4,No,No,88.42,Married
+EMP0132,David Perez,53,Female,Customer Service,Customer Service Supervisor,High School,55951,0,3,3,2,No,No,87.93,Married
+EMP0133,Patricia Moore,60,Female,Customer Service,Customer Support Specialist,Bachelor,91095,16,4,4,1,No,No,87.04,Married
+EMP0134,Jessica Rodriguez,53,Male,It,Systems Administrator,Bachelor,91287,8,4,4,3,No,No,96.67,Married
+EMP0135,Charles Ramirez,25,Male,Marketing,Marketing Manager,Bachelor,53103,29,4,4,3,Yes,No,96.0,Married
+EMP0136,Carol Wilson,51,Male,Marketing,Brand Manager,Bachelor,75359,20,2,4,2,Yes,Yes,89.49,Single
+EMP0137,Robert Robinson,58,Male,It,It Manager,Master,105085,12,3,4,2,No,Yes,82.04,Married
+EMP0138,Barbara Harris,44,Female,Marketing,Content Writer,Bachelor,78874,20,4,3,3,No,No,90.79,Single
+EMP0139,Nancy Thompson,60,Female,Sales,Sales Executive,Bachelor,84770,18,3,1,2,Yes,No,90.88,Single
+EMP0140,Robert Thompson,36,Female,Finance,Financial Analyst,Bachelor,60004,20,3,3,4,No,No,97.11,Married
+EMP0141,Maria Gonzalez,64,Female,Hr,Hr Coordinator,Master,109586,18,1,3,2,Yes,Yes,67.44,Married
+EMP0142,Sandra Lee,50,Female,Sales,Sales Lead,Bachelor,73233,24,3,2,4,Yes,No,89.43,Divorced
+EMP0143,Anna Anderson,57,Female,Sales,Sales Manager,Bachelor,85613,24,5,2,3,Yes,Yes,74.9,Married
+EMP0144,Mark Taylor,34,Female,Operations,Operations Specialist,High School,50123,21,2,4,3,Yes,Yes,92.88,Divorced
+EMP0145,Joseph Brown,53,Female,It,Software Developer,Bachelor,82615,16,3,4,3,Yes,No,89.61,Divorced
+EMP0146,Lisa Davis,28,Male,Operations,Operations Manager,Master,74738,22,3,4,3,No,No,83.82,Married
+EMP0147,Michael Hernandez,43,Male,Sales,Business Development Manager,Bachelor,69540,22,4,3,2,No,Yes,83.79,Married
+EMP0148,John Jackson,49,Male,It,Systems Administrator,Bachelor,69184,29,4,1,2,Yes,No,90.15,Married
+EMP0149,Barbara Davis,23,Female,It,Database Administrator,Master,75415,9,3,1,2,Yes,Yes,77.54,Widowed
+EMP0150,Thomas Davis,63,Female,Operations,Operations Specialist,High School,70610,9,4,2,4,Yes,No,88.7,Married
+EMP0151,John Williams,27,Male,It,Database Administrator,Bachelor,54097,3,4,1,3,Yes,Yes,76.4,Single
+EMP0152,Daniel Lee,49,Female,Finance,Finance Manager,Bachelor,92965,7,5,1,2,No,Yes,87.67,Married
+EMP0153,Emily Davis,49,Female,Marketing,Digital Marketing Specialist,Phd,113493,21,4,4,1,Yes,No,93.12,Single
+EMP0154,Michael Lewis,41,Male,Finance,Financial Analyst,Bachelor,65241,19,3,3,2,No,No,91.01,Married
+EMP0155,Emily Ramirez,51,Male,Hr,Hr Specialist,Master,96868,19,3,2,3,Yes,No,86.51,Single
+EMP0156,William Williams,32,Female,Sales,Account Manager,Bachelor,65742,17,2,1,2,No,Yes,80.65,Married
+EMP0157,Charles Davis,49,Male,Marketing,Marketing Manager,High School,57566,13,3,3,3,Yes,No,93.3,Divorced
+EMP0158,James Perez,46,Female,Sales,Sales Executive,Bachelor,66808,17,5,1,4,Yes,No,93.49,Single
+EMP0159,Patricia Miller,60,Male,Marketing,Marketing Analyst,Phd,127596,27,3,4,1,Yes,Yes,83.29,Single
+EMP0160,Barbara Jones,54,Female,It,Database Administrator,Bachelor,78659,13,3,3,2,Yes,No,87.39,Single
+EMP0161,Nancy Robinson,22,Female,Customer Service,Customer Service Representative,Master,79366,19,4,3,2,No,Yes,62.77,Married
+EMP0162,Mark Jackson,48,Female,Operations,Supply Chain Analyst,Master,101400,20,4,2,2,Yes,Yes,96.4,Single
+EMP0163,Thomas Thomas,34,Female,Customer Service,Customer Service Representative,Bachelor,59763,23,2,1,1,Yes,No,85.45,Single
+EMP0164,Lisa Sanchez,62,Male,It,It Manager,Bachelor,96405,14,3,3,1,Yes,Yes,66.28,Single
+EMP0165,Patricia Sanchez,24,Male,Operations,Process Analyst,Bachelor,52339,21,3,3,4,No,No,92.65,Married
+EMP0166,Jennifer Miller,60,Male,It,Tech Lead,Bachelor,92263,29,4,3,2,No,No,83.46,Single
+EMP0167,Sarah Brown,27,Female,It,Systems Administrator,Master,77423,3,1,1,2,Yes,Yes,75.56,Married
+EMP0168,Sandra Wilson,29,Female,Finance,Financial Analyst,Master,72768,12,3,3,4,No,No,94.74,Single
+EMP0169,Anna Wilson,48,Female,Marketing,Digital Marketing Specialist,Bachelor,72782,26,4,3,3,No,No,100.0,Married
+EMP0170,Jennifer Anderson,30,Male,Customer Service,Customer Service Representative,Bachelor,63149,22,3,4,1,No,No,93.94,Single
+EMP0171,Betty White,58,Male,Operations,Supply Chain Analyst,Master,104326,7,4,2,3,Yes,No,89.8,Married
+EMP0172,Emily Perez,54,Male,It,Database Administrator,Bachelor,79981,17,4,2,2,Yes,Yes,81.59,Single
+EMP0173,Christopher Lee,63,Male,It,Tech Lead,Master,106224,11,3,3,3,No,No,82.96,Married
+EMP0174,Sarah Johnson,45,Female,Operations,Supply Chain Analyst,Bachelor,75117,22,5,3,3,No,No,89.75,Divorced
+EMP0175,Richard White,36,Male,Hr,Hr Coordinator,Master,94312,13,4,3,3,No,No,89.75,Divorced
+EMP0176,William Sanchez,53,Male,Sales,Sales Manager,High School,55662,1,2,3,2,No,No,92.77,Married
+EMP0177,Betty Brown,53,Female,It,Tech Lead,Bachelor,81121,17,4,3,3,No,No,100.0,Married
+EMP0178,Lisa Miller,45,Male,Hr,Payroll Specialist,Bachelor,80061,23,4,4,1,No,No,82.32,Married
+EMP0179,Robert Moore,62,Male,Hr,Payroll Specialist,Bachelor,89601,1,4,3,1,Yes,Yes,78.74,Married
+EMP0180,Joseph Jones,33,Female,Hr,Payroll Specialist,Bachelor,63261,10,3,4,2,Yes,No,82.83,Single
+EMP0181,Jennifer Garcia,60,Male,Sales,Sales Lead,Master,102688,8,5,3,1,No,Yes,77.97,Married
+EMP0182,James Anderson,23,Female,Sales,Business Development Manager,Master,73141,11,3,4,2,No,No,87.68,Married
+EMP0183,Lisa Ramirez,24,Female,Customer Service,Support Lead,Bachelor,51064,16,3,4,3,No,No,84.53,Single
+EMP0184,Catherine Williams,58,Female,It,Systems Administrator,High School,70928,14,3,2,4,Yes,Yes,89.3,Single
+EMP0185,Joseph Sanchez,38,Male,It,Tech Lead,High School,51936,24,2,4,2,No,Yes,84.05,Single
+EMP0186,Betty Ramirez,23,Female,Operations,Supply Chain Analyst,Bachelor,63947,16,4,1,2,Yes,Yes,88.37,Married
+EMP0187,Barbara Brown,23,Male,Hr,Hr Manager,Bachelor,53898,25,2,4,2,Yes,No,89.34,Single
+EMP0188,Emily Lee,49,Male,Customer Service,Quality Analyst,Bachelor,78628,28,2,3,2,No,Yes,81.43,Single
+EMP0189,Barbara Clark,44,Male,Operations,Operations Manager,Bachelor,72971,25,5,1,1,No,No,99.97,Single
+EMP0190,John Williams,58,Female,Sales,Sales Manager,Bachelor,84234,17,3,3,4,No,No,91.99,Married
+EMP0191,Catherine Harris,53,Male,It,It Manager,Bachelor,82692,21,1,4,2,No,No,96.04,Married
+EMP0192,Betty Davis,54,Male,Marketing,Content Writer,Bachelor,80522,5,2,1,2,Yes,Yes,77.06,Single
+EMP0193,Jessica Wilson,22,Female,Customer Service,Customer Service Representative,Phd,85842,16,2,3,1,No,Yes,87.73,Single
+EMP0194,Patricia Thomas,40,Male,It,It Manager,High School,54587,22,3,3,4,No,No,89.26,Single
+EMP0195,Robert Ramirez,23,Male,Finance,Accountant,Master,65967,23,4,4,3,Yes,No,82.52,Divorced
+EMP0196,Richard Lewis,47,Male,Sales,Sales Manager,Bachelor,80699,17,3,3,4,No,Yes,81.94,Married
+EMP0197,Emily Garcia,53,Male,Customer Service,Quality Analyst,Bachelor,87585,7,2,2,3,No,Yes,78.24,Married
+EMP0198,Richard Smith,27,Male,Hr,Hr Manager,Master,74409,8,4,1,2,No,Yes,69.0,Single
+EMP0199,Richard Rodriguez,53,Male,Customer Service,Customer Support Specialist,Master,90390,5,4,3,2,Yes,No,92.96,Married
+EMP0200,Catherine Sanchez,25,Female,Finance,Financial Analyst,Phd,84960,4,3,3,3,No,No,87.53,Married
+EMP0201,Karen Anderson,32,Male,Finance,Controller,High School,46484,11,4,4,2,No,No,100.0,Single
+EMP0202,Maria Wilson,38,Male,It,Database Administrator,High School,45885,24,3,1,3,Yes,No,84.68,Single
+EMP0203,Daniel White,59,Female,Hr,Hr Coordinator,Master,102003,28,4,3,1,Yes,Yes,72.3,Married
+EMP0204,Karen Moore,45,Male,Sales,Account Manager,Bachelor,70476,27,4,1,1,Yes,No,96.35,Married
+EMP0205,Sandra Thompson,26,Female,Hr,Hr Specialist,Bachelor,58203,10,3,2,3,Yes,No,91.33,Divorced
+EMP0206,Patricia Jones,55,Male,Sales,Sales Executive,High School,65733,24,5,3,3,No,No,96.25,Married
+EMP0207,Robert Martinez,27,Male,Operations,Process Analyst,High School,33805,0,1,3,3,No,No,93.9,Married
+EMP0208,Robert Johnson,43,Male,It,Systems Administrator,Master,89165,10,4,3,1,No,No,89.09,Single
+EMP0209,Thomas White,32,Male,Sales,Sales Lead,Bachelor,58041,18,2,4,3,No,No,85.1,Married
+EMP0210,Barbara Johnson,37,Male,Customer Service,Support Lead,Bachelor,60387,8,4,3,1,No,No,97.36,Married
+EMP0211,Nancy Hernandez,54,Male,Marketing,Marketing Manager,Bachelor,90076,26,4,4,1,No,Yes,71.69,Single
+EMP0212,Emily Johnson,30,Male,Customer Service,Customer Support Specialist,Bachelor,56388,1,4,4,2,Yes,Yes,86.47,Divorced
+EMP0213,Thomas Thomas,27,Male,Customer Service,Customer Service Supervisor,High School,41085,11,2,3,1,No,Yes,89.35,Single
+EMP0214,Charles Robinson,37,Male,Sales,Business Development Manager,Bachelor,72606,3,4,4,2,Yes,No,91.37,Single
+EMP0215,Betty Taylor,50,Male,It,It Manager,High School,62991,3,4,3,2,No,No,90.48,Married
+EMP0216,Jessica Johnson,24,Male,Operations,Operations Specialist,Master,69841,17,4,1,2,Yes,Yes,74.13,Married
+EMP0217,Charles Williams,41,Male,Operations,Operations Manager,Bachelor,71018,14,4,3,1,Yes,No,94.31,Married
+EMP0218,Betty Garcia,57,Female,Sales,Business Development Manager,Bachelor,84879,18,4,1,1,No,No,76.77,Single
+EMP0219,Michael Martin,40,Male,Operations,Process Analyst,Master,83481,12,3,3,1,No,No,95.58,Married
+EMP0220,Michael Perez,47,Female,Hr,Recruiter,Master,96621,18,3,3,1,No,No,92.6,Married
+EMP0221,Betty Davis,24,Female,Hr,Hr Specialist,Bachelor,46104,16,4,1,3,Yes,No,90.89,Married
+EMP0222,Richard Brown,40,Male,It,It Manager,Bachelor,73938,5,2,2,2,Yes,No,93.21,Widowed
+EMP0223,Mark Jackson,41,Female,Finance,Financial Analyst,Bachelor,66676,15,5,4,2,No,No,85.13,Married
+EMP0224,Lisa Jackson,53,Female,Finance,Financial Analyst,Master,102005,23,4,3,2,No,Yes,62.7,Single
+EMP0225,Carol Johnson,28,Male,Sales,Sales Manager,Phd,92416,11,5,2,3,Yes,No,94.34,Married
+EMP0226,Carol Williams,62,Male,Marketing,Content Writer,Master,108705,18,3,3,4,Yes,No,98.58,Single
+EMP0227,Jennifer Perez,54,Female,Hr,Hr Coordinator,Bachelor,84933,4,5,3,3,No,No,83.3,Single
+EMP0228,Thomas Jackson,61,Female,Sales,Business Development Manager,Master,106625,16,4,3,3,Yes,Yes,73.58,Married
+EMP0229,Charles Hernandez,60,Male,Marketing,Content Writer,Bachelor,92356,25,4,4,2,No,Yes,88.02,Widowed
+EMP0230,Catherine Rodriguez,39,Male,Customer Service,Support Lead,High School,40270,22,4,3,3,No,No,93.79,Single
+EMP0231,Robert Perez,61,Male,Marketing,Marketing Manager,Bachelor,89631,25,3,2,3,No,No,100.0,Married
+EMP0232,Daniel Hernandez,22,Male,Operations,Operations Specialist,Phd,94694,28,4,4,2,Yes,No,97.38,Single
+EMP0233,Lisa Rodriguez,32,Female,Finance,Finance Manager,Bachelor,54998,0,4,4,2,No,Yes,88.68,Married
+EMP0234,Richard Jones,49,Male,Finance,Controller,Master,93611,27,2,1,2,Yes,Yes,75.89,Married
+EMP0235,Sandra Lee,46,Male,Sales,Sales Lead,Bachelor,76569,26,3,2,4,Yes,No,94.62,Married
+EMP0236,Maria Anderson,44,Female,It,Tech Lead,Bachelor,72897,24,5,2,3,Yes,Yes,93.96,Single
+EMP0237,William Robinson,52,Male,It,Tech Lead,High School,61753,23,5,3,3,No,No,91.18,Married
+EMP0238,Matthew Robinson,51,Male,Hr,Payroll Specialist,Bachelor,81445,22,5,3,2,Yes,Yes,81.06,Widowed
+EMP0239,Michael Smith,63,Female,Operations,Operations Specialist,Master,114173,9,4,3,2,Yes,No,92.71,Married
+EMP0240,Joseph Martin,56,Female,It,Software Developer,Bachelor,89548,14,3,4,1,No,No,88.68,Married
+EMP0241,Thomas Brown,28,Male,Sales,Business Development Manager,Master,78049,22,3,3,1,Yes,Yes,84.15,Divorced
+EMP0242,Michael Moore,37,Male,Hr,Hr Manager,Master,83793,20,3,1,3,Yes,No,93.22,Single
+EMP0243,Robert Taylor,47,Male,Operations,Operations Specialist,Master,98362,20,1,2,3,Yes,No,99.4,Married
+EMP0244,James Jones,23,Male,Sales,Sales Lead,Bachelor,60499,10,3,3,2,Yes,No,91.05,Divorced
+EMP0245,Catherine Lopez,22,Male,Marketing,Brand Manager,Bachelor,49336,12,3,2,3,Yes,Yes,87.4,Single
+EMP0246,Mark Williams,33,Male,It,Systems Administrator,Bachelor,56127,4,3,3,2,No,Yes,80.72,Married
+EMP0247,Mark Davis,26,Male,It,Software Developer,Phd,94535,0,5,4,4,No,No,95.2,Single
+EMP0248,Anna Martinez,58,Male,Finance,Financial Analyst,Master,105398,23,3,2,2,Yes,No,90.75,Married
+EMP0249,Jessica Anderson,53,Male,Marketing,Digital Marketing Specialist,Bachelor,70136,11,5,3,2,No,No,94.87,Married
+EMP0250,Anthony Moore,30,Male,It,Tech Lead,Master,82237,10,4,3,2,No,No,95.64,Single
+EMP0251,Daniel Martinez,62,Male,Operations,Supply Chain Analyst,Bachelor,87323,16,3,3,1,No,No,86.67,Married
+EMP0252,Carol Sanchez,56,Male,Finance,Financial Analyst,Bachelor,83547,3,3,2,1,Yes,No,97.51,Single
+EMP0253,Christopher Taylor,40,Male,Hr,Hr Specialist,High School,49659,14,2,3,3,Yes,No,91.17,Married
+EMP0254,John Perez,37,Female,Marketing,Brand Manager,Master,85952,24,3,1,4,Yes,Yes,78.24,Single
+EMP0255,Anthony Moore,24,Female,Operations,Operations Manager,High School,35547,29,4,4,3,No,No,88.45,Divorced
+EMP0256,Maria Robinson,41,Female,Finance,Accountant,Master,86822,8,2,1,1,Yes,No,93.49,Single
+EMP0257,Sandra Brown,45,Female,Marketing,Marketing Analyst,Master,95565,20,3,3,3,No,Yes,81.96,Divorced
+EMP0258,Mark Jones,54,Male,Marketing,Brand Manager,Master,100702,19,3,3,1,No,Yes,84.97,Married
+EMP0259,James Brown,45,Male,Operations,Operations Specialist,High School,56694,18,5,4,1,No,No,93.95,Single
+EMP0260,Mark Brown,32,Male,Marketing,Content Writer,Bachelor,63076,18,4,2,3,Yes,No,95.04,Married
+EMP0261,Nancy Moore,29,Female,Operations,Process Analyst,Bachelor,52322,11,4,1,3,Yes,Yes,100.0,Married
+EMP0262,David Rodriguez,57,Female,Operations,Supply Chain Analyst,Bachelor,90429,4,2,1,1,Yes,No,92.2,Married
+EMP0263,Maria Martin,59,Male,Finance,Controller,High School,64320,9,4,2,1,Yes,No,88.33,Single
+EMP0264,Robert Thompson,61,Male,Operations,Operations Specialist,Master,113040,16,4,2,4,No,No,81.9,Married
+EMP0265,William Miller,41,Male,Sales,Sales Executive,Bachelor,70836,4,4,3,1,No,Yes,72.44,Single
+EMP0266,Sandra Lee,56,Male,Marketing,Marketing Analyst,Bachelor,93190,21,5,2,2,Yes,Yes,91.88,Single
+EMP0267,Betty Rodriguez,46,Female,Marketing,Content Writer,Bachelor,72882,15,3,1,3,Yes,No,95.6,Married
+EMP0268,Charles Thomas,56,Female,Sales,Account Manager,Bachelor,82253,6,5,4,1,No,No,85.25,Single
+EMP0269,James Lewis,46,Male,Marketing,Content Writer,Bachelor,73902,27,5,2,1,Yes,No,100.0,Single
+EMP0270,Catherine Ramirez,50,Female,Sales,Sales Lead,Bachelor,76484,8,1,2,2,No,Yes,84.61,Single
+EMP0271,Emily Williams,39,Female,It,Software Developer,Master,90999,2,4,2,3,Yes,Yes,85.68,Single
+EMP0272,Christopher Wilson,39,Male,Operations,Process Analyst,Bachelor,58918,14,5,4,3,No,No,100.0,Single
+EMP0273,Anthony Rodriguez,23,Male,Sales,Sales Lead,Phd,80731,15,2,2,3,No,No,100.0,Widowed
+EMP0274,Emily Smith,56,Male,Operations,Operations Specialist,Master,98660,17,4,4,4,No,No,95.91,Single
+EMP0275,William Harris,37,Male,Marketing,Marketing Analyst,Bachelor,69751,13,5,3,3,No,No,96.15,Married
+EMP0276,David Lee,62,Male,It,Systems Administrator,Master,118553,2,4,1,2,Yes,Yes,89.38,Single
+EMP0277,James Garcia,57,Male,Sales,Account Manager,High School,64477,11,3,4,2,No,Yes,80.07,Divorced
+EMP0278,Nancy Anderson,54,Male,Hr,Hr Coordinator,Master,101155,8,4,2,3,Yes,Yes,84.29,Single
+EMP0279,Barbara Thompson,25,Male,Finance,Financial Analyst,Bachelor,53350,27,3,1,3,Yes,No,94.87,Divorced
+EMP0280,Jennifer Moore,54,Female,Customer Service,Support Lead,Master,107809,6,4,4,3,No,No,91.37,Married
+EMP0281,John Brown,35,Male,Finance,Financial Analyst,Master,78363,8,2,3,3,No,Yes,74.28,Single
+EMP0282,Michael Lewis,42,Male,Hr,Hr Specialist,Master,91191,12,4,3,1,No,No,90.67,Divorced
+EMP0283,Daniel Lewis,41,Male,Finance,Finance Manager,Master,93875,17,4,2,2,Yes,No,87.06,Married
+EMP0284,David Moore,29,Female,It,Systems Administrator,Bachelor,59505,4,4,3,2,No,Yes,82.51,Single
+EMP0285,Emily Clark,28,Male,Operations,Operations Manager,High School,36947,12,4,3,1,No,No,83.1,Married
+EMP0286,Anna Jackson,24,Male,Sales,Account Manager,Bachelor,57005,3,4,2,1,No,Yes,84.73,Divorced
+EMP0287,Barbara Jones,38,Female,Operations,Supply Chain Analyst,Bachelor,52483,1,4,2,3,Yes,No,83.84,Married
+EMP0288,Jennifer Jones,54,Female,It,Software Developer,Master,105389,15,2,1,3,No,No,89.98,Single
+EMP0289,Emily Martinez,33,Female,Customer Service,Quality Analyst,Bachelor,57729,8,4,2,2,No,No,94.52,Married
+EMP0290,Anna Lewis,43,Male,It,Database Administrator,Phd,96846,8,3,4,2,No,No,95.96,Married
+EMP0291,Catherine Sanchez,43,Male,Finance,Controller,Bachelor,73556,5,5,3,2,Yes,Yes,87.38,Divorced
+EMP0292,Betty Johnson,51,Female,Customer Service,Customer Service Representative,Master,105868,10,2,4,1,No,Yes,84.56,Married
+EMP0293,Mark Lopez,59,Female,Sales,Sales Manager,High School,66312,21,3,2,3,Yes,No,86.4,Single
+EMP0294,Robert Perez,59,Female,Customer Service,Quality Analyst,Master,111764,23,4,3,3,Yes,No,96.9,Divorced
+EMP0295,Lisa Perez,29,Female,Operations,Logistics Coordinator,Master,85061,21,4,2,3,Yes,Yes,73.23,Single
+EMP0296,Sarah Lopez,48,Male,Sales,Business Development Manager,Bachelor,82574,0,2,2,3,Yes,No,97.47,Single
+EMP0297,Matthew Moore,48,Female,It,Database Administrator,Bachelor,84199,3,4,2,3,Yes,No,95.14,Married
+EMP0298,Mark Ramirez,55,Male,Operations,Operations Specialist,Master,106710,12,4,2,1,Yes,No,98.79,Married
+EMP0299,Jennifer Martin,42,Male,Sales,Sales Executive,Bachelor,70377,22,4,3,2,Yes,Yes,82.2,Single
+EMP0300,Nancy Jones,51,Male,Finance,Accountant,Bachelor,70990,12,3,4,1,No,No,87.91,Married
+EMP0301,Catherine Robinson,54,Male,It,Systems Administrator,Bachelor,80769,12,4,3,4,Yes,Yes,71.66,Married
+EMP0302,Lisa Ramirez,49,Male,Finance,Budget Analyst,High School,52783,1,4,2,1,Yes,Yes,72.55,Married
+EMP0303,Jessica Sanchez,54,Male,Sales,Sales Manager,Bachelor,92854,8,4,1,1,Yes,No,83.82,Married
+EMP0304,Karen Garcia,26,Female,Marketing,Content Writer,High School,33120,23,4,1,4,Yes,Yes,89.54,Married
+EMP0305,Mark Wilson,40,Male,Customer Service,Support Lead,High School,48616,7,4,3,4,No,No,97.34,Single
+EMP0306,John Garcia,25,Female,Customer Service,Support Lead,High School,35757,6,3,3,3,Yes,No,94.77,Single
+EMP0307,Nancy Robinson,56,Male,Operations,Operations Manager,Phd,119218,3,1,4,1,No,Yes,81.74,Divorced
+EMP0308,William Sanchez,38,Male,Sales,Sales Executive,Bachelor,74475,17,3,1,1,Yes,Yes,98.49,Single
+EMP0309,Catherine Wilson,49,Male,Operations,Supply Chain Analyst,Phd,108886,2,2,3,2,No,Yes,81.21,Married
+EMP0310,Karen Perez,51,Male,Sales,Sales Manager,Bachelor,79973,27,3,3,1,No,No,93.1,Married
+EMP0311,Betty White,50,Male,Sales,Sales Manager,Bachelor,74287,5,4,3,1,No,No,91.76,Married
+EMP0312,Karen Davis,27,Male,It,Systems Administrator,Bachelor,48399,11,3,3,2,Yes,No,90.31,Single
+EMP0313,James Garcia,56,Male,It,Tech Lead,Bachelor,80941,11,5,3,4,No,No,95.15,Married
+EMP0314,Karen Thompson,62,Female,Operations,Operations Manager,High School,69814,20,1,3,2,No,Yes,76.93,Married
+EMP0315,Sarah Gonzalez,58,Male,Operations,Supply Chain Analyst,Bachelor,83853,27,4,1,3,No,No,88.5,Widowed
+EMP0316,Betty Johnson,45,Female,It,Database Administrator,Bachelor,69537,7,4,3,3,Yes,Yes,87.45,Single
+EMP0317,Betty Thomas,50,Male,Hr,Hr Manager,Bachelor,70968,21,3,1,2,Yes,Yes,78.02,Married
+EMP0318,Lisa Miller,52,Female,Customer Service,Customer Support Specialist,Master,99584,21,2,3,3,No,No,92.67,Married
+EMP0319,Anthony Robinson,56,Female,It,Software Developer,Bachelor,76476,0,4,3,2,Yes,No,90.29,Married
+EMP0320,Joseph Lopez,54,Female,It,Database Administrator,High School,65800,3,3,3,1,Yes,No,91.94,Married
+EMP0321,Maria Clark,42,Male,Sales,Sales Executive,Master,90412,20,5,4,3,No,No,88.63,Single
+EMP0322,Karen Ramirez,53,Male,Operations,Process Analyst,Bachelor,73712,27,4,4,1,No,No,88.8,Single
+EMP0323,Lisa Davis,44,Male,Operations,Operations Specialist,High School,50453,10,5,4,4,No,No,87.9,Married
+EMP0324,John Perez,54,Female,Hr,Hr Specialist,Phd,113239,2,3,3,1,No,No,96.22,Married
+EMP0325,Robert Gonzalez,24,Female,Sales,Business Development Manager,High School,33595,12,4,3,3,No,No,92.86,Married
+EMP0326,William Rodriguez,39,Female,Operations,Logistics Coordinator,Master,93702,24,4,3,2,Yes,No,96.59,Single
+EMP0327,Betty Williams,46,Male,Finance,Controller,Phd,99624,16,4,4,1,Yes,No,97.13,Single
+EMP0328,Matthew Rodriguez,63,Female,Hr,Payroll Specialist,Bachelor,91575,21,3,3,1,No,No,89.7,Single
+EMP0329,Anna Lee,52,Female,Customer Service,Support Lead,High School,59199,21,4,4,3,No,No,96.41,Single
+EMP0330,Charles Gonzalez,24,Male,Sales,Sales Manager,High School,35356,9,4,4,3,No,Yes,81.89,Married
+EMP0331,Sandra Clark,61,Male,It,Database Administrator,Bachelor,90065,20,4,3,3,Yes,No,91.21,Divorced
+EMP0332,Barbara Hernandez,45,Female,Customer Service,Quality Analyst,High School,49240,11,3,2,2,Yes,No,98.26,Single
+EMP0333,John Brown,53,Female,It,It Manager,Master,99404,14,5,1,3,No,No,94.77,Single
+EMP0334,Mark Rodriguez,43,Female,Finance,Controller,High School,47019,20,2,4,3,No,No,90.24,Single
+EMP0335,Jessica Jackson,44,Male,It,It Manager,Bachelor,77380,9,4,2,3,No,No,94.44,Married
+EMP0336,James Johnson,23,Female,Hr,Hr Coordinator,Phd,86106,13,5,4,2,No,No,85.67,Single
+EMP0337,Sarah Martin,48,Male,Customer Service,Quality Analyst,Master,105505,12,4,3,3,No,No,93.24,Divorced
+EMP0338,Jennifer Lopez,63,Male,It,It Manager,Bachelor,90696,4,4,3,3,No,No,84.5,Married
+EMP0339,Nancy Sanchez,23,Male,Marketing,Marketing Manager,Bachelor,47457,5,3,4,2,Yes,Yes,74.12,Widowed
+EMP0340,William Wilson,47,Female,Hr,Hr Specialist,Bachelor,67431,23,5,3,3,No,No,94.92,Divorced
+EMP0341,Carol Taylor,38,Female,Hr,Payroll Specialist,Bachelor,56984,1,3,3,3,No,No,78.65,Married
+EMP0342,Sarah Gonzalez,61,Male,Sales,Sales Lead,Bachelor,81079,21,4,3,1,Yes,No,100.0,Married
+EMP0343,Mark Jackson,54,Male,Finance,Budget Analyst,High School,63335,16,4,2,1,No,No,96.17,Single
+EMP0344,Robert Rodriguez,30,Female,It,Systems Administrator,Master,80543,3,4,3,2,No,No,82.81,Married
+EMP0345,Emily Thompson,64,Male,Marketing,Marketing Manager,Bachelor,84094,13,3,2,3,Yes,Yes,100.0,Divorced
+EMP0346,Jennifer Smith,60,Female,It,Systems Administrator,Bachelor,92475,9,4,4,3,No,No,100.0,Single
+EMP0347,Charles Robinson,50,Male,Customer Service,Customer Service Supervisor,Bachelor,75584,2,4,4,1,Yes,No,91.1,Divorced
+EMP0348,Karen Moore,63,Male,Sales,Business Development Manager,Bachelor,91733,24,2,2,3,Yes,No,87.37,Single
+EMP0349,Sandra White,47,Male,Marketing,Brand Manager,Master,103061,2,5,3,4,No,No,100.0,Divorced
+EMP0350,Nancy White,56,Male,Operations,Operations Specialist,Master,108484,14,1,3,1,No,Yes,79.25,Divorced
+EMP0351,Sandra Miller,46,Female,Operations,Process Analyst,Master,92657,5,3,2,4,No,Yes,83.29,Married
+EMP0352,Anna Wilson,45,Male,Marketing,Marketing Analyst,High School,48544,16,1,4,4,No,Yes,91.74,Married
+EMP0353,Michael Perez,34,Male,Operations,Supply Chain Analyst,Bachelor,51240,11,2,1,3,No,Yes,80.77,Married
+EMP0354,Catherine Hernandez,28,Female,Finance,Controller,Bachelor,52404,21,5,2,3,Yes,No,90.79,Married
+EMP0355,Carol Hernandez,57,Male,Sales,Sales Lead,High School,63944,19,3,3,4,No,Yes,71.82,Divorced
+EMP0356,Sandra Ramirez,41,Male,Sales,Sales Lead,Bachelor,64064,23,3,3,3,Yes,Yes,76.96,Married
+EMP0357,Sarah White,22,Female,Customer Service,Quality Analyst,Master,69343,28,3,3,2,No,No,90.7,Married
+EMP0358,Mark Martinez,29,Female,Finance,Budget Analyst,High School,37384,10,4,3,3,No,Yes,72.09,Married
+EMP0359,Charles Martinez,37,Male,Operations,Operations Specialist,Bachelor,63875,24,4,3,3,Yes,Yes,72.82,Married
+EMP0360,Sandra Wilson,35,Female,It,Database Administrator,Bachelor,59749,3,3,3,3,No,No,92.17,Married
+EMP0361,William Gonzalez,33,Female,Sales,Sales Lead,High School,41843,25,3,1,2,Yes,Yes,67.2,Married
+EMP0362,Daniel Martinez,44,Male,Sales,Sales Manager,Bachelor,74209,27,5,2,3,Yes,No,87.6,Married
+EMP0363,Barbara Jones,36,Male,Operations,Process Analyst,Phd,93548,25,3,2,1,Yes,Yes,97.56,Single
+EMP0364,Robert Wilson,49,Female,It,Tech Lead,Master,104054,5,4,2,4,Yes,No,90.27,Married
+EMP0365,Sandra Gonzalez,55,Female,Hr,Payroll Specialist,Phd,117507,0,3,3,2,Yes,No,89.65,Married
+EMP0366,Sandra White,23,Male,It,It Manager,Bachelor,51094,19,4,2,1,Yes,No,90.25,Single
+EMP0367,Mark Garcia,53,Female,Sales,Account Manager,High School,64541,22,3,2,2,Yes,No,90.33,Single
+EMP0368,Carol Jackson,44,Female,Finance,Financial Analyst,Bachelor,73166,27,4,2,1,Yes,No,94.87,Married
+EMP0369,Maria Gonzalez,43,Male,Hr,Hr Specialist,Bachelor,75765,15,3,4,3,No,No,94.52,Single
+EMP0370,Barbara Clark,46,Male,Operations,Operations Specialist,Master,95435,14,5,4,4,Yes,Yes,78.87,Single
+EMP0371,John Martinez,43,Male,It,Database Administrator,High School,47937,16,3,3,3,No,No,90.93,Married
+EMP0372,Maria Miller,43,Female,It,Database Administrator,Bachelor,72807,7,4,4,1,No,No,98.56,Divorced
+EMP0373,Jennifer Sanchez,63,Male,Sales,Sales Manager,Bachelor,85281,27,3,3,1,No,Yes,69.92,Married
+EMP0374,Thomas Martin,27,Female,Sales,Account Manager,Bachelor,55542,25,3,3,3,No,Yes,81.54,Widowed
+EMP0375,Christopher Hernandez,36,Female,It,Software Developer,Master,83833,11,4,1,4,No,No,92.68,Married
+EMP0376,Joseph Anderson,64,Female,It,It Manager,Bachelor,90959,26,3,3,2,No,No,88.12,Single
+EMP0377,Joseph Perez,58,Male,Finance,Budget Analyst,Bachelor,85357,21,5,3,2,No,Yes,81.08,Married
+EMP0378,Robert Taylor,54,Female,Hr,Hr Coordinator,Bachelor,72590,20,5,3,2,Yes,No,87.44,Married
+EMP0379,Patricia Sanchez,29,Male,Operations,Logistics Coordinator,Bachelor,54256,9,5,3,4,No,Yes,87.1,Married
+EMP0380,Mark Sanchez,26,Female,Marketing,Marketing Manager,Master,74464,26,1,3,3,No,No,85.31,Single
+EMP0381,Nancy Garcia,60,Male,Operations,Operations Specialist,Master,108799,14,4,3,2,No,Yes,90.5,Married
+EMP0382,Sandra Williams,25,Male,Sales,Sales Executive,Phd,82861,29,3,4,2,No,No,91.63,Single
+EMP0383,Maria Taylor,27,Female,It,Tech Lead,Master,81328,8,5,2,4,No,No,89.76,Married
+EMP0384,Sandra Lee,53,Male,Sales,Account Manager,Bachelor,76669,1,4,3,1,No,No,86.98,Single
+EMP0385,Carol Hernandez,51,Male,Hr,Hr Manager,Master,103847,4,4,3,2,Yes,No,97.15,Married
+EMP0386,Michael Clark,56,Female,Customer Service,Customer Support Specialist,Bachelor,86135,5,4,3,3,Yes,No,88.74,Married
+EMP0387,Matthew Davis,61,Female,Sales,Account Manager,Bachelor,85768,6,4,3,1,Yes,Yes,72.66,Single
+EMP0388,Sandra Martinez,37,Female,It,It Manager,Master,93876,20,2,1,1,No,No,97.26,Married
+EMP0389,Lisa Sanchez,34,Female,Finance,Financial Analyst,High School,36031,24,4,3,3,No,Yes,74.77,Married
+EMP0390,Robert Jones,63,Male,Operations,Operations Specialist,Master,115595,0,3,2,4,Yes,No,91.53,Married
+EMP0391,John Johnson,51,Male,Finance,Finance Manager,Bachelor,84002,22,4,3,3,No,No,96.09,Divorced
+EMP0392,Lisa Thomas,40,Male,Sales,Sales Lead,Bachelor,64646,25,4,3,4,No,No,92.79,Married
+EMP0393,Carol Ramirez,38,Male,It,Tech Lead,Master,92962,6,4,3,3,No,No,100.0,Married
+EMP0394,Matthew Williams,40,Female,It,Database Administrator,Master,86749,19,3,1,3,Yes,No,87.83,Single
+EMP0395,Joseph Wilson,49,Female,Sales,Sales Executive,Bachelor,78443,24,4,3,2,No,No,90.95,Single
+EMP0396,Mark Lee,47,Male,It,Systems Administrator,Bachelor,76301,29,3,2,3,No,Yes,80.93,Single
+EMP0397,Thomas Miller,58,Male,Sales,Business Development Manager,High School,65328,11,4,4,4,No,No,95.11,Married
+EMP0398,Daniel Thompson,47,Female,Sales,Account Manager,Bachelor,79054,15,1,4,2,No,No,98.44,Single
+EMP0399,Richard Thomas,44,Male,It,Systems Administrator,Bachelor,75967,15,3,4,2,No,Yes,82.59,Single
+EMP0400,Richard Davis,30,Female,Sales,Account Manager,Master,69257,10,3,3,2,No,No,91.31,Married
+EMP0401,David Lee,33,Male,Finance,Budget Analyst,Bachelor,67521,20,4,3,1,No,Yes,70.14,Married
+EMP0402,Daniel Smith,22,Female,Operations,Operations Manager,Master,61687,3,1,2,1,No,No,92.56,Married
+EMP0403,Mark Harris,22,Male,Operations,Supply Chain Analyst,High School,35162,12,3,2,3,Yes,No,88.75,Single
+EMP0404,Betty Harris,55,Female,Hr,Hr Manager,High School,68633,6,5,3,4,No,No,95.09,Married
+EMP0405,Mark Brown,53,Female,Sales,Sales Manager,Master,95545,3,2,3,2,Yes,Yes,78.72,Married
+EMP0406,Matthew Wilson,46,Female,Sales,Sales Lead,High School,51945,14,4,4,1,No,Yes,80.07,Married
+EMP0407,Lisa Garcia,61,Female,Finance,Accountant,High School,63471,18,4,2,1,Yes,Yes,70.32,Single
+EMP0408,Karen Thompson,22,Female,Operations,Operations Manager,High School,28925,8,5,4,4,No,No,82.94,Married
+EMP0409,Charles Anderson,37,Female,Sales,Account Manager,Phd,98459,10,4,3,2,Yes,Yes,96.89,Divorced
+EMP0410,Emily Moore,60,Male,Customer Service,Customer Service Representative,Master,111898,7,4,3,2,No,No,92.65,Single
+EMP0411,Lisa Robinson,26,Female,Sales,Sales Executive,Bachelor,60551,0,4,2,2,No,Yes,85.23,Widowed
+EMP0412,Betty Brown,43,Female,It,Database Administrator,Bachelor,77978,22,3,1,2,Yes,No,87.44,Married
+EMP0413,Joseph Jones,50,Male,Operations,Process Analyst,Bachelor,75189,24,4,3,2,No,No,96.38,Single
+EMP0414,Karen Anderson,24,Female,Marketing,Content Writer,Master,70953,23,1,3,4,No,Yes,87.56,Married
+EMP0415,Sandra Taylor,33,Female,Operations,Operations Manager,Master,72582,7,5,2,3,No,No,87.99,Single
+EMP0416,Barbara Martin,47,Female,Operations,Operations Manager,Bachelor,70970,12,3,3,3,Yes,Yes,73.52,Single
+EMP0417,William Harris,37,Male,It,Systems Administrator,Bachelor,69824,21,4,4,2,No,No,88.34,Married
+EMP0418,Mark Anderson,58,Male,Operations,Operations Manager,High School,74077,26,3,4,3,No,No,91.86,Married
+EMP0419,Carol Clark,43,Female,Sales,Sales Lead,Master,84828,3,4,4,3,No,No,92.84,Divorced
+EMP0420,Nancy Lewis,50,Female,Marketing,Content Writer,Master,95037,7,2,2,1,No,Yes,82.31,Married
+EMP0421,Charles Wilson,35,Male,It,Systems Administrator,Bachelor,62867,2,5,2,3,Yes,No,98.49,Single
+EMP0422,Anthony Robinson,49,Female,Operations,Operations Specialist,High School,58400,28,4,3,2,Yes,No,88.43,Married
+EMP0423,Barbara Anderson,26,Female,It,It Manager,High School,29951,8,3,3,3,No,Yes,73.31,Married
+EMP0424,Mark Garcia,51,Male,Finance,Accountant,Phd,116120,28,4,1,2,Yes,No,92.0,Married
+EMP0425,Nancy Ramirez,26,Female,It,Tech Lead,Bachelor,51630,1,4,2,4,Yes,No,83.53,Married
+EMP0426,Patricia Anderson,33,Male,Operations,Operations Specialist,Master,80927,1,4,3,1,Yes,No,95.48,Divorced
+EMP0427,James Harris,37,Male,Sales,Business Development Manager,Bachelor,67731,27,3,2,3,Yes,Yes,82.78,Married
+EMP0428,Lisa Clark,47,Male,Sales,Sales Manager,Bachelor,75032,12,3,2,3,Yes,Yes,79.3,Married
+EMP0429,Christopher Rodriguez,47,Female,Hr,Recruiter,Bachelor,72818,14,3,2,3,Yes,Yes,78.85,Single
+EMP0430,Matthew Harris,42,Male,Sales,Sales Manager,High School,49451,27,3,1,2,Yes,Yes,89.28,Widowed
+EMP0431,Charles Thomas,60,Male,Marketing,Marketing Manager,Bachelor,87558,22,5,3,2,Yes,Yes,89.03,Single
+EMP0432,Christopher Davis,57,Male,Hr,Hr Coordinator,Master,103149,11,2,3,3,No,Yes,80.03,Single
+EMP0433,James Anderson,54,Male,Customer Service,Support Lead,Bachelor,80706,25,4,3,2,No,No,94.96,Single
+EMP0434,Michael Thompson,51,Female,It,Tech Lead,Bachelor,86993,3,3,2,2,Yes,No,96.32,Married
+EMP0435,Maria Davis,58,Male,Sales,Sales Manager,High School,68804,25,4,2,3,No,Yes,84.68,Married
+EMP0436,James Hernandez,44,Male,Operations,Operations Specialist,Phd,105522,7,4,3,3,No,No,90.97,Married
+EMP0437,William Lewis,31,Female,Finance,Budget Analyst,Master,82484,8,5,3,2,No,No,93.91,Divorced
+EMP0438,Barbara Williams,26,Male,It,It Manager,Bachelor,52330,22,3,3,2,No,Yes,73.69,Divorced
+EMP0439,David Jones,57,Male,Finance,Accountant,Phd,125865,4,4,2,2,No,No,92.36,Single
+EMP0440,Lisa Gonzalez,55,Male,Operations,Operations Specialist,Bachelor,84848,23,3,4,3,No,No,90.83,Single
+EMP0441,Daniel Jones,52,Male,Hr,Hr Specialist,Bachelor,79463,19,1,2,3,No,No,90.05,Married
+EMP0442,Daniel Miller,31,Male,Customer Service,Support Lead,Master,81238,17,3,3,3,No,No,83.37,Divorced
+EMP0443,Michael Wilson,40,Male,Customer Service,Customer Service Supervisor,Master,80145,10,4,3,4,Yes,No,86.86,Married
+EMP0444,Jennifer Hernandez,53,Male,Finance,Financial Analyst,Master,95366,14,3,3,2,No,No,89.57,Married
+EMP0445,Barbara Anderson,22,Female,Sales,Account Manager,High School,24030,27,4,2,1,Yes,Yes,89.16,Single
+EMP0446,Jennifer Johnson,26,Male,Operations,Logistics Coordinator,Bachelor,54714,21,3,3,1,No,No,93.43,Married
+EMP0447,Robert Clark,25,Female,Sales,Business Development Manager,Master,81662,8,4,3,2,No,No,96.7,Married
+EMP0448,Jennifer Gonzalez,37,Female,Sales,Sales Manager,Bachelor,76156,16,3,2,4,No,Yes,91.94,Married
+EMP0449,Mark Harris,45,Male,Hr,Hr Manager,Bachelor,76190,26,4,1,3,Yes,Yes,84.63,Single
+EMP0450,Thomas Thompson,37,Female,It,Database Administrator,Bachelor,67504,25,5,2,2,No,Yes,83.12,Divorced
+EMP0451,John Ramirez,23,Male,Marketing,Content Writer,Bachelor,41994,11,4,4,2,No,No,87.14,Married
+EMP0452,Mark Harris,49,Female,Operations,Supply Chain Analyst,Bachelor,74286,6,4,1,3,Yes,Yes,97.89,Single
+EMP0453,Thomas Gonzalez,53,Male,Operations,Logistics Coordinator,Master,97061,9,3,4,3,No,No,84.91,Married
+EMP0454,Patricia Smith,48,Male,It,Database Administrator,Bachelor,72895,24,4,3,1,No,No,92.59,Married
+EMP0455,Anna Martinez,41,Male,It,Systems Administrator,High School,48159,25,3,4,4,No,No,96.16,Married
+EMP0456,Matthew Gonzalez,45,Female,It,Database Administrator,Bachelor,70639,24,3,4,3,No,No,96.23,Married
+EMP0457,Betty Lewis,33,Male,Customer Service,Customer Service Supervisor,Master,71103,9,4,3,1,Yes,No,86.22,Married
+EMP0458,Anthony Wilson,56,Female,Sales,Sales Manager,Bachelor,87739,26,5,2,4,Yes,No,89.9,Divorced
+EMP0459,Barbara White,54,Male,Marketing,Marketing Analyst,Bachelor,76636,12,2,2,1,Yes,Yes,75.61,Single
+EMP0460,Nancy Moore,54,Female,Finance,Controller,Master,103196,18,4,2,4,Yes,No,82.1,Single
+EMP0461,Karen Martin,64,Male,It,Software Developer,Master,122370,10,4,3,4,No,Yes,83.04,Single
+EMP0462,Mark Davis,58,Female,Operations,Process Analyst,Master,101403,12,2,2,3,No,Yes,76.26,Married
+EMP0463,Patricia Davis,33,Male,It,Database Administrator,Master,68348,20,3,2,3,No,No,99.53,Married
+EMP0464,James Wilson,24,Male,Marketing,Brand Manager,Bachelor,50569,7,3,3,2,No,Yes,86.92,Divorced
+EMP0465,Patricia Smith,22,Male,Marketing,Content Writer,Master,75504,7,3,4,4,No,No,92.21,Married
+EMP0466,Richard Hernandez,54,Male,It,Tech Lead,Bachelor,91791,3,3,2,3,Yes,No,89.64,Married
+EMP0467,Sandra Perez,61,Female,Hr,Hr Specialist,Master,102852,14,3,1,3,No,Yes,82.92,Widowed
+EMP0468,Karen Gonzalez,31,Male,Finance,Finance Manager,Master,81483,27,3,1,4,Yes,No,90.72,Single
+EMP0469,Nancy Garcia,64,Female,Marketing,Marketing Manager,Master,109673,10,4,4,4,Yes,No,92.35,Married
+EMP0470,Anthony Anderson,50,Male,Hr,Payroll Specialist,Master,97470,10,4,3,3,Yes,No,100.0,Married
+EMP0471,Catherine Jones,34,Male,Finance,Finance Manager,Bachelor,75221,0,5,2,2,No,No,86.68,Married
+EMP0472,Carol Moore,33,Male,Finance,Financial Analyst,Bachelor,53485,16,3,2,4,No,No,91.16,Married
+EMP0473,John Robinson,52,Male,Operations,Supply Chain Analyst,Phd,116268,14,4,2,3,Yes,Yes,87.65,Married
+EMP0474,Richard Jackson,23,Female,Sales,Sales Executive,Master,73338,19,5,1,4,No,No,90.0,Single
+EMP0475,Thomas Perez,56,Male,Operations,Supply Chain Analyst,High School,69428,5,4,4,3,No,No,99.9,Married
+EMP0476,John Williams,44,Male,Marketing,Marketing Analyst,Bachelor,72489,23,3,3,2,Yes,No,95.39,Married
+EMP0477,Christopher Wilson,38,Female,Sales,Sales Lead,High School,47540,21,4,3,2,Yes,No,88.41,Married
+EMP0478,David Ramirez,47,Female,Hr,Recruiter,Master,93041,27,3,4,3,No,No,93.02,Married
+EMP0479,Joseph Garcia,29,Male,Customer Service,Quality Analyst,Master,78345,24,3,2,3,Yes,No,88.48,Divorced
+EMP0480,Emily Rodriguez,50,Male,Sales,Sales Lead,Bachelor,76284,14,4,3,2,No,No,88.02,Married
+EMP0481,Richard Hernandez,47,Female,Marketing,Digital Marketing Specialist,Bachelor,78107,8,4,4,3,Yes,No,91.3,Married
+EMP0482,Robert Anderson,31,Male,It,It Manager,Master,77151,13,1,2,2,Yes,Yes,92.11,Married
+EMP0483,William Hernandez,47,Male,Hr,Hr Coordinator,Master,96885,17,5,3,3,No,No,95.73,Married
+EMP0484,Matthew Lewis,55,Male,Marketing,Content Writer,Bachelor,82853,25,4,2,2,Yes,No,91.89,Divorced
+EMP0485,Richard Rodriguez,62,Female,It,It Manager,Bachelor,95630,16,4,2,1,No,No,95.91,Married
+EMP0486,Matthew Clark,28,Female,It,Software Developer,Bachelor,55743,17,5,1,1,No,No,93.34,Married
+EMP0487,Jennifer Rodriguez,25,Male,It,Software Developer,Bachelor,44134,4,3,3,1,No,No,86.15,Single
+EMP0488,Anthony Williams,32,Male,Finance,Finance Manager,Bachelor,66309,19,5,3,2,No,No,91.27,Married
+EMP0489,Patricia Smith,50,Male,Sales,Account Manager,Master,93471,19,4,4,1,Yes,Yes,81.41,Single
+EMP0490,Nancy Moore,57,Female,It,Software Developer,Master,101731,8,2,3,1,No,Yes,88.09,Married
+EMP0491,Emily Lopez,46,Male,Customer Service,Quality Analyst,Bachelor,71021,10,4,4,4,Yes,No,89.17,Single
+EMP0492,Lisa Lee,42,Male,Hr,Hr Specialist,Master,96872,23,4,4,4,No,No,87.44,Single
+EMP0493,Michael Harris,57,Female,Finance,Accountant,Bachelor,74321,21,4,2,2,Yes,Yes,81.64,Single
+EMP0494,Christopher Johnson,31,Male,It,Software Developer,Bachelor,74688,0,5,3,4,No,Yes,76.84,Single
+EMP0495,Matthew Smith,58,Female,Operations,Logistics Coordinator,High School,71280,17,4,1,1,Yes,Yes,79.41,Single
+EMP0496,Lisa Miller,30,Male,Sales,Sales Lead,Bachelor,59116,5,4,3,3,No,No,91.6,Divorced
+EMP0497,Anthony Smith,45,Male,Customer Service,Support Lead,Master,92725,26,5,4,3,No,No,90.08,Married
+EMP0498,Carol Jones,56,Male,It,It Manager,Phd,120427,1,4,1,2,Yes,Yes,89.71,Married
+EMP0499,Lisa Jones,56,Female,Hr,Recruiter,High School,66605,14,3,3,2,No,No,99.07,Married
+EMP0500,Patricia Perez,57,Female,Sales,Sales Manager,Bachelor,88226,28,5,3,2,No,No,96.31,Single
